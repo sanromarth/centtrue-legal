@@ -56,7 +56,7 @@
   <main>
     <header>
       <h1>CentTrue Privacy Policy</h1>
-      <p class="date">Effective <time datetime="2026-12-18">December 18, 2026</time></p>
+      <p class="date">Effective <time datetime="2026-12-26">December 26, 2026</time></p>
       <p>CentTrue is an Android app for land measurements and unofficial field records.</p>
       <p>CentTrue has no accounts, ads, analytics, or tracking. You can measure land, split plots, save surveys, and create reports offline.</p>
     </header>
@@ -68,13 +68,13 @@
 
     <section aria-labelledby="local">
       <h2 id="local">Survey information on your device</h2>
-      <p>CentTrue stores working drafts and saved surveys in a private SQLite database on your device. Records can include plot names, notes, map or GPS coordinates, measurements, and timestamps. CentTrue does not upload or sync the survey database.</p>
-      <p>You can delete individual saved surveys from Saved and clear working drafts from the map or Tape screen. To remove all local surveys, drafts, preferences, and caches, clear CentTrue’s app storage in Android Settings. These actions do not remove copies already exported to another destination.</p>
+      <p>CentTrue stores working drafts and saved surveys in a private SQLite database on your device. Records can include plot names, notes, map or GPS coordinates, measurements, and timestamps. Fieldbook keeps your plots on this device. CentTrue also remembers your last five coordinate searches locally. CentTrue does not upload or sync the survey database.</p>
+      <p>You can delete plots in Fieldbook, clear 3D Map and Tape drafts, or discard an unfinished GPS Corners survey. To remove all local surveys, drafts, preferences, and caches, clear CentTrue’s app storage in Android Settings. These actions do not remove copies already exported to another destination.</p>
     </section>
 
     <section aria-labelledby="location">
       <h2 id="location">Foreground location</h2>
-      <p>When you grant precise location, CentTrue uses current position while the app is in use to center the map or record a corner in Walk GPS. A corner lock samples position over 20 seconds to assess the fix. CentTrue does not ask for background location. You can deny or revoke permission in Android Settings and still use Tape and manual map tools.</p>
+      <p>When you grant precise location, CentTrue uses your position while the app is open to center the map on request or record a point in GPS Corners. You can choose a 10, 20, or 30-second averaging window. CentTrue uses repeated readings to estimate the corner position and check their consistency. Voice guidance plays from audio files bundled with the app. CentTrue does not ask for background location. You can deny or revoke permission in Android Settings and still use Tape and manual map tools.</p>
       <p>CentTrue uses Google Play services’ Fused Location Provider when available and the Android GPS provider as a fallback. Your device’s location services may use network information under your system settings. See <a href="https://support.google.com/android/answer/15157297?hl=en">Google’s Android Location Accuracy information</a> for details.</p>
     </section>
 
@@ -91,10 +91,18 @@
       <p>See the <a href="https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement">Esri Privacy Statement</a> and the <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation Privacy Policy</a>.</p>
     </section>
 
+    <section aria-labelledby="backups">
+      <h2 id="backups">Fieldbook backups</h2>
+      <p>You can export saved Fieldbook plots to a plain-text JSON file. It can include plot names, measurements, coordinates, and notes. Photos and working drafts are excluded. The file is unencrypted, so choose a location you trust.</p>
+      <p>Android’s document picker lets you choose where to save a backup or which file to import. CentTrue reads the selected file on your device and adds new plots to Fieldbook, skipping duplicates. A storage provider you select may sync files to its own servers. Delete backup copies where you saved them.</p>
+    </section>
+
     <section aria-labelledby="exports">
       <h2 id="exports">Exports, sharing, and temporary files</h2>
-      <p>CentTrue creates survey PDFs, partition plan PDFs, and GeoJSON files offline on your device. Exports may contain coordinates and notes. When you save or share a file, its contents go to the location, app, or recipient you choose. The summary action copies text to the Android clipboard for you to paste. Other apps and storage providers handle the copies you send them. Remove exported copies at the destination or clear the clipboard separately.</p>
-      <p>CentTrue may keep temporary PDF or GeoJSON share files in its private proof cache. It checks for and deletes proof files older than 7 days on startup and when preparing a new shared proof. There is no scheduled background cleanup, so an older file can remain until the next check or until you clear app storage.</p>
+      <p>CentTrue creates Survey PDFs, Partition PDFs with stake-out details, and GeoJSON files on your device. Reports may contain names, coordinates, and notes. You choose where to save a file and which app to use when sharing it.</p>
+      <p>You can share a localized plot summary through WhatsApp or another app, or send comparison text showing differences between plots or against a claimed area. These messages may include plot names and measurements. Copying a summary places text on the Android clipboard. You decide where to paste it.</p>
+      <p>Recipients and apps handle shared copies under their own policies. Remove exported copies at their destination and clear the clipboard separately.</p>
+      <p>CentTrue keeps temporary sharing copies of PDFs and GeoJSON files in a private report cache. At startup and before preparing a new shared report, CentTrue deletes copies older than seven days. Cleanup runs only at those times, so older copies may remain until the next check. You can also clear the app cache in Android Settings.</p>
     </section>
   </main>
 </body>
